@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 114337" src="https://github.com/user-attachments/assets/3b4f3ad6-6e17-4789-ae39-9a97039c9dd3" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 114359" src="https://github.com/user-attachments/assets/603051df-a955-42f1-b82e-8c816a13573e" />
 
 # Student Attendance Management System
 
