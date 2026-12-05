@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f7;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #243b64;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-container,
+.table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #243b64;
+    margin-bottom: 20px;
+}
+
+#attendanceForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #3867d6;
+}
+
+.buttons {
+    grid-column: span 2;
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#submitBtn {
+    background: #3867d6;
+    color: white;
+}
+
+#submitBtn:hover {
+    background: #244eaa;
+}
+
+#cancelBtn {
+    background: #777;
+    color: white;
+}
+
+.refresh-btn {
+    background: #159b75;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background: #243b64;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f7fa;
+}
+
+.edit-btn {
+    background: #f0ad35;
+    color: white;
+    margin: 3px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    margin: 3px;
+}
+
+.present {
+    color: #159b55;
+    font-weight: bold;
+}
+
+.absent {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    #attendanceForm {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        grid-column: span 1;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}

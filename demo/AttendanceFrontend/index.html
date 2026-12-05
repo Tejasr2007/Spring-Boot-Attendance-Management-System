@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Attendance Management System</h1>
+
+        <p class="subtitle">
+            Manage Student Attendance Records
+        </p>
+
+        <!-- Attendance Form -->
+        <div class="form-container">
+
+            <h2 id="formTitle">Add Attendance</h2>
+
+            <form id="attendanceForm">
+
+                <input type="hidden" id="attendanceId">
+
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter student name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentRollNumber">Student Roll Number</label>
+                    <input type="text" id="studentRollNumber"
+                        placeholder="Enter roll number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="courseName">Course Name</label>
+                    <input type="text" id="courseName"
+                        placeholder="Enter course name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sessionDate">Session Date</label>
+                    <input type="date" id="sessionDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="attendanceStatus">Attendance Status</label>
+
+                    <select id="attendanceStatus" required>
+                        <option value="">Select Status</option>
+                        <option value="Present">Present</option>
+                        <option value="Absent">Absent</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="sessionTopic">Session Topic</label>
+                    <input type="text" id="sessionTopic"
+                        placeholder="Enter session topic" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="trainerName">Trainer Name</label>
+                    <input type="text" id="trainerName"
+                        placeholder="Enter trainer name" required>
+                </div>
+
+                <div class="buttons">
+
+                    <button type="submit" id="submitBtn">
+                        Add Attendance
+                    </button>
+
+                    <button type="button" id="cancelBtn"
+                        onclick="resetForm()">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- Attendance Records -->
+        <div class="table-container">
+
+            <h2>Attendance Records</h2>
+
+            <button type="button" class="refresh-btn"
+                onclick="getAttendance()">
+                Refresh Records
+            </button>
+
+            <div class="table-scroll">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Student Name</th>
+                            <th scope="col">Roll Number</th>
+                            <th scope="col">Course</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Topic</th>
+                            <th scope="col">Trainer</th>
+                            <th scope="col">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="attendanceTable">
+
+                        <tr>
+                            <td colspan="9">
+                                Loading records...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
